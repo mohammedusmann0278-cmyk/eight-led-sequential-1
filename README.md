@@ -251,6 +251,7 @@ LED8 ← LED7 ← LED6 ← LED5
 ```
 
 The sequence repeats continuously.
+<img width="1600" height="768" alt="image" src="https://github.com/user-attachments/assets/0cc4c0d3-b6d9-46b8-89ac-8d21f56ee36c" />
 
 ---
 
